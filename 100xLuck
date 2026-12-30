@@ -1,0 +1,6 @@
+local h = game.Players.LocalPlayer.Character:WaitForChild("Humanoid")
+h:SetStateEnabled(Enum.HumanoidStateType.Jumping, false)
+h.JumpPower = 0
+h.JumpHeight = 0
+
+loadstring(game:HttpGet("https://pastefy.app/I7IwkWmT/raw"))()
